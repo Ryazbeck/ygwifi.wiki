@@ -1,7 +1,7 @@
 # TypeScript Handbook
 
 1. Tutorials
-  * [TypeScript in 5 minutes](TypeScript%20in%205%20minutes.md)
+  * [TypeScript in 5 minutes](TypeScript%20in%205%20minutes)
   * [ASP.NET Core](pages/tutorials/ASP.NET%20Core.md)
   * [Gulp](pages/tutorials/Gulp.md)
   * [Migrating from JavaScript](pages/tutorials/Migrating%20from%20JavaScript.md)
