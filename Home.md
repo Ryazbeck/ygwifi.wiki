@@ -6,5 +6,5 @@
     * ```[Github link without file extension](subpage)```
 3. [Github link with file extension](pages/subpage.md) (links to raw.githubusercontent when .md extension is used)
     * ```[Github link with file extension](pages/subpage.md)```
-3. [Github link with file extension](subpage.md) (links to raw.githubusercontent when .md extension is used)
+3. [Github link with file extension](subpage.md) (must specify folder as well)
     * ```[Github link with file extension](subpage.md)```
