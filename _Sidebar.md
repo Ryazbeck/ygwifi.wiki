@@ -4,5 +4,5 @@
     * ```[[Github link syntax]]```
 2. [Github link without file extension](pages/subpage)
     * ```[Github link without file extension](pages/subpage)```
-3. [Github link with file extension](pages/subpage.md)
+3. [Github link with file extension](pages/subpage.md) (links to raw.githubusercontent when .md extension is used)
     * ```[Github link with file extension](pages/subpage.md)```
