@@ -1,8 +1,6 @@
 
 # Contents
 
-<br/>
-
 ### Getting started
 
 1.  Follow the read me
