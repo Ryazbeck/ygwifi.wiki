@@ -1,5 +1,5 @@
 
-### How to use it
+### How to use
 
 swimm.com or install the swimm extension in VSCode or IntelliJ
 
