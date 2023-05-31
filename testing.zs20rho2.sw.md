@@ -1,10 +1,3 @@
----
-id: zs20rho2
-title: Testing
-file_version: 1.1.2
-app_version: 1.9.14
----
-
 ### Rspec
 
 Here's testing with Rspec
