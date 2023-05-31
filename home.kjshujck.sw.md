@@ -1,5 +1,5 @@
 
-### How to use d
+### How to use this
 
 swimm.com or install the swimm extension in VSCode or IntelliJ
 
