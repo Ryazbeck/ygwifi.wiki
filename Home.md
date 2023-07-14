@@ -11,6 +11,6 @@ Edit and create docs at swimm.com and you can commit them to a PR on github for 
 
 [[test-file]]
 
-[[Test-file-in-docs.md]]
+[[Test-file-in-docs]]
 
 [Test-file in docs](docs/Test-file-in-docs.md)
