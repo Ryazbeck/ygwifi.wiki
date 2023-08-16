@@ -15,11 +15,19 @@ Filename as display name
 
 -----
 
-Linking directly to file
+Linking directly to file (without extension)
+
+`[Test file](docs/Test-file-in-docs)`:
+
+[Test file](docs/Test-file-in-docs)
+
+----
+
+Linking directly to file (with extension)
 
 `[Test file](docs/Test-file-in-docs.md)`:
 
-[Test file](docs/Test-file-in-docs)
+[Test file](docs/Test-file-in-docs.md)
 
 -----
 
