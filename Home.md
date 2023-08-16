@@ -15,7 +15,7 @@ Filename as display name (no extension)
 
 -----
 
-Linking directly to file (without extension)
+Linking directly to file (no extension)
 
 `[Test file](docs/Test-file-in-docs)`:
 
