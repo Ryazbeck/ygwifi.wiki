@@ -1,5 +1,5 @@
 
-Display name to the left of "|" Filename is to the right
+Display name to the left of "|" Filename is to the right (no extension)
 
 `[[Test-file in docs|Test-file-in-docs]]`:
 
@@ -7,7 +7,7 @@ Display name to the left of "|" Filename is to the right
 
 -----
 
-Filename as display name
+Filename as display name (no extension)
 
 `[[Test-file-in-docs]]`:
 
