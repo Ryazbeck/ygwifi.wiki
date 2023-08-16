@@ -19,7 +19,7 @@ Linking directly to file
 
 `[Test file](docs/Test-file-in-docs.md)`:
 
-[Test file](docs/Test-file-in-docs.md)
+[Test file](docs/Test-file-in-docs)
 
 -----
 
