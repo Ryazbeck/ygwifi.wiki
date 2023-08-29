@@ -1,36 +1,11 @@
 
-Display name to the left of "|" Filename is to the right (no extension)
+### How to use
 
-`[[Test-file in docs|Test-file-in-docs]]`:
+swimm.com or install the swimm extension in VSCode or IntelliJ
 
-[[Test-file in docs|Test-file-in-docs]]
+### How to contribute
 
------
+Clone the Platform repo and commit your doc edits to a PR for review
 
-Filename as display name (no extension)
+Edit and create docs at swimm.com and you can commit them to a PR on github for review
 
-`[[Test-file-in-docs]]`:
-
-[[Test-file-in-docs]]
-
------
-
-Linking directly to file (no extension)
-
-`[Test file](docs/Test-file-in-docs)`:
-
-[Test file](docs/Test-file-in-docs)
-
-----
-
-Linking directly to file (with extension)
-
-`[Test file](docs/Test-file-in-docs.md)`:
-
-[Test file](docs/Test-file-in-docs.md)
-
------
-
-This wiki directory looks like this:
-
-![](dir.png)
